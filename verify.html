@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <link rel="stylesheet" href="style.css">
+        <link rel="icon" href="./assets/foldable-phone.png" type="image/jpg">
+        <title>Verificador de Numero</title>
+    </head>
+    <body>
+        <main>
+        <div class="container">
+            <div class="box">
+                <input type="tel" id="tel" placeholder="Verificar Número">
+                <img src="./assets/globo.png" onclick="pesquisarNum(event)" id="img-pesquisa">
+            </div>
+            <h2 id="valido"></h2>
+            <h2 id="numVerificado"></h2>
+            <h2 id="tipo"></h2>
+            <h2 id="codigoPais"></h2>
+            <h2 id="nomePais"></h2>
+            <h2 id="local"></h2>
+        </div>
+        </main>
+        <script src="main.js"></script>
+    </body>
+</html>

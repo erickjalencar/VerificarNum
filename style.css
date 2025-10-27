@@ -1,0 +1,38 @@
+body {
+  background-image:url(./assets/background.jpg);
+  background-size: cover;
+  font-family: Arial, sans-serif;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100vh;
+  margin: 0;
+}
+
+.container {
+  background: rgb(112, 168, 241);
+  padding: 45px;
+  border-radius: 20px;
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.1);
+  text-align: center;
+  width: 400px;
+}
+
+input {
+  width: 70%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 8px;
+}
+
+#img-pesquisa {
+    width: 45px;
+    height: 30px;
+    cursor: pointer;
+}
+
+#resultado {
+  margin-top: 20px;
+  text-align: center;
+}
